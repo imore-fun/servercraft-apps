@@ -17,7 +17,7 @@
 3. 提交后，在 ServerCraft → 应用市场 → 添加来源，填：
 
 ```
-https://raw.githubusercontent.com/imore-fun/servercraft-apps/main/marketplace.json
+https://cdn.jsdelivr.net/gh/imore-fun/servercraft-apps@main/marketplace.json
 ```
 
 ## 当前应用
