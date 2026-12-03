@@ -1,0 +1,6 @@
+{
+  "schema": "servercraft.marketplace/2",
+  "apps": [
+    { "repo": "kangbuwen/servercraft-app-relay" }
+  ]
+}
