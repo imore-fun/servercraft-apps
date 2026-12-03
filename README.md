@@ -17,11 +17,11 @@
 3. 提交后，在 ServerCraft → 应用市场 → 添加来源，填：
 
 ```
-https://raw.githubusercontent.com/kangbuwen/servercraft-apps/main/marketplace.json
+https://raw.githubusercontent.com/imore-fun/servercraft-apps/main/marketplace.json
 ```
 
 ## 当前应用
 
 | 应用 | 仓库 | 说明 |
 |---|---|---|
-| 出口网络（relay） | `kangbuwen/servercraft-app-relay` | RelayCraft 控制台：部署控制面/节点、用户/用量/审计 |
+| 出口网络（relay） | `imore-fun/servercraft-app-relay` | RelayCraft 控制台：部署控制面/节点、用户/用量/审计 |
