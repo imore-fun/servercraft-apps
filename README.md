@@ -13,11 +13,16 @@
 ```
 
 可选字段：`branch`（默认 `main`）、`path`（默认 `app.json`）。
+也可以用**不可变直链**（推荐，避免 CDN 缓存旧清单）：
+
+```json
+{ "manifest": "https://cdn.jsdelivr.net/gh/owner/your-app@v1.2.3/app.json" }
+```
 
 3. 提交后，在 ServerCraft → 应用市场 → 添加来源，填：
 
 ```
-https://cdn.jsdelivr.net/gh/imore-fun/servercraft-apps@main/marketplace.json
+https://cdn.jsdelivr.net/gh/imore-fun/servercraft-apps@v1/marketplace.json
 ```
 
 ## 当前应用
