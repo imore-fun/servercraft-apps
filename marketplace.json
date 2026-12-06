@@ -2,7 +2,7 @@
   "schema": "servercraft.marketplace/2",
   "apps": [
     {
-      "manifest": "https://cdn.jsdelivr.net/gh/imore-fun/servercraft-app-relay@v0.1.2/app.json"
+      "manifest": "https://cdn.jsdelivr.net/gh/imore-fun/servercraft-app-relay@v0.1.3/app.json"
     }
   ]
 }
